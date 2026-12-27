@@ -8,7 +8,6 @@
 
 /vendor/bin/hw/wpa_supplicant_hi1102                                         u:object_r:hal_wifi_supplicant_default_exec:s0
 
-/vendor/bin/cmr_migrate_nv                                                    u:object_r:cmr_migrate_nv_exec:s0
 
 
 # C00 EMUI 9.1 partition labels, matching aliases to physical nodes.

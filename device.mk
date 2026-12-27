@@ -18,8 +18,7 @@ $(call soong_config_set,huaweiAudioVars,mediapadm5lte_stream_compat,true)
 PRODUCT_PACKAGES += \
     init.mediapadm5lte.rc \
     fstab.mediapadm5lte \
-    fstab.modem \
-    cmr_migrate_nv
+    fstab.modem
 
 # Device-specific Bluetooth HCI feature compatibility proxy
 PRODUCT_PACKAGES += \
