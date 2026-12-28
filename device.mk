@@ -7,6 +7,11 @@
 # Inherit from hi3660
 $(call inherit-product, device/huawei/hi3660/common.mk)
 
+# Leave CPU time for the foreground during app installs and bulk restores.
+PRODUCT_SYSTEM_PROPERTIES += \
+    dalvik.vm.dex2oat-threads=4 \
+    dalvik.vm.restore-dex2oat-threads=4
+
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.telephony.default_network=9 \
     telephony.lteOnCdmaDevice=1
