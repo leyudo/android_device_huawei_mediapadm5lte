@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<displayConfiguration>
+    <autoBrightness enabled="true" />
+
+    <ambientBrightnessChangeThresholds>
+        <brighteningThresholds>
+            <minimum>1.5</minimum>
+        </brighteningThresholds>
+    </ambientBrightnessChangeThresholds>
+</displayConfiguration>
