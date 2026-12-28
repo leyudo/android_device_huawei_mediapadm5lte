@@ -24,9 +24,10 @@ PRODUCT_BRAND := HUAWEI
 PRODUCT_MODEL := MediaPad-M5
 PRODUCT_MANUFACTURER := HUAWEI
 
-# BuildDesc corresponds to the stock ro.huawei.build.fingerprint.
-# LineageDesc sets ro.build.display.id cleanly without altering signing keys or fingerprint.
+# BuildDesc/BuildFingerprint match the stock SHT-AL09 C00 HarmonyOS 2.0.0.230 firmware
+# so Google Play / GMS identifies HUAWEI MediaPad M5 8.4 (HWSHT / SHT-AL09).
+# LineageDesc sets ro.build.display.id cleanly without altering signing keys.
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="CMR-AL09-user 102.0.0 HUAWEICMR-AL09 230-CHN-LGRP1 release-keys" \
-    BuildFingerprint=HUAWEI/CMR-AL09/HWCMR09:9/HUAWEICMR-AL09/102.0.0.230C00:user/release-keys \
+    BuildDesc="SHT-AL09-user 102.0.0 HUAWEISHT-AL09 230-CHN-LGRP1 release-keys" \
+    BuildFingerprint=HUAWEI/SHT-AL09/HWSHT:9/HUAWEISHT-AL09/102.0.0.230C00:user/release-keys \
     LineageDesc=BP1A.250505.005
