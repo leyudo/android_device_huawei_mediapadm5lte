@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Allow lock screen rotation by default on the tablet. -->
+    <bool name="config_lockScreenRotationEnabledByDefault">true</bool>
+
+    <!-- MediaPad M5 has no independently illuminated navigation buttons. -->
+    <integer name="config_deviceSupportsButtonBrightnessControl">0</integer>
+</resources>
